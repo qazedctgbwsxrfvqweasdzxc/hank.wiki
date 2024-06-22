@@ -1,1 +1,1 @@
-System Block Diagram
+![https://i.imgur.com/bYfgead.jpeg](https://i.imgur.com/bYfgead.jpeg)
